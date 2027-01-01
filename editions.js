@@ -93,8 +93,8 @@ window.EDITIONS = {
         nextPhotoLabel: "Siguiente foto →",
         photos: [
             { src: "fotos/ry/1.jpg", caption: "(≧∇≦)ﾉ" },
-            { src: "fotos/ry/2.jpg", caption: "(●'◡'●)" },
-            { src: "fotos/ry/3.jpg", caption: "(╯▽╰ )" }
+            { src: "fotos/ry/2.jpg", caption: "(╯▽╰ )" },
+            { src: "fotos/ry/3.jpg", caption: "(●'◡'●)" }
         ]
     },
     
