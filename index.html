@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#292536">
+
+    <title>El estudio olvidado</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PANTALLA DE BIENVENIDA -->
+    <main id="welcome-screen" class="screen welcome-screen">
+
+        <div class="welcome-content">
+            <p class="eyebrow">UN PEQUEÑO LUGAR ENTRE SUEÑOS Y RECUERDOS</p>
+
+            <h1>EL ESTUDIO<br>OLVIDADO</h1>
+
+            <div class="welcome-divider"></div>
+
+            <p class="welcome-description">
+                Un pequeño y tranquilo lugar, lleno de libros, objetos curiosos,
+                seres vivos que crecen y sueños olvidados.
+            </p>
+
+            <button id="enter-button" class="primary-button" type="button">
+                Entrar al estudio
+            </button>
+
+            <p class="welcome-footer">
+                TOMA TU TIEMPO, NO HAY POR QUÉ APURARSE.
+            </p>
+        </div>
+
+        <div class="welcome-decoration decoration-one">✧</div>
+        <div class="welcome-decoration decoration-two">☾</div>
+        <div class="welcome-decoration decoration-three">✦</div>
+
+    </main>
+
+
+    <!-- THE FORGOTTEN STUDY -->
+    <main id="museum-screen" class="screen museum-screen hidden">
+
+        <!-- CABECERA -->
+        <header class="museum-header">
+
+            <div class="brand">
+                <span class="brand-symbol">✧</span>
+                <div>
+                    <h2>EL ESTUDIO OLVIDADO</h2>
+                    <p>UN PEQUEÑO LUGAR CON MARAVILLAS</p>
+                </div>
+            </div>
+
+            <div class="visitor-info">
+                <span>VISITANTE</span>
+                <strong id="visitor-name">VISITANTE CURIOSO</strong>
+                <button id="reset-progress-button" class="secondary-button" type="button">
+                    Reiniciar partida
+                </button>
+            </div>
+
+        </header>
+
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <section class="museum-content">
+
+            <!-- INFORMACIÓN DE SALA -->
+            <div class="room-heading">
+                <div>
+                    <p class="eyebrow" id="room-number">
+                        CUARTO 001
+                    </p>
+
+                    <h2 id="room-title">
+                        La entrada
+                    </h2>
+
+                    <p id="room-description">
+                        Bienvenido a un lugar olvidado por el tiempo.
+                    </p>
+                </div>
+
+                <div class="room-status">
+                    <span>COLECCIÓN</span>
+                    <strong id="collection-counter">0 / 9</strong>
+                </div>
+            </div>
+
+
+            <!-- ESCENARIO ILUSTRADO -->
+            <div id="museum-scene" class="museum-scene" aria-label="Illustrated room">
+                <!-- El fondo y los objetos de cada habitación se cargan desde main.js. -->
+                <div id="scene-hotspots"></div>
+            </div>
+
+
+            <!-- CONTROLES DE NAVEGACIÓN -->
+            <nav class="room-navigation" aria-label="Navegación entre cuartos">
+
+                <button id="previous-room" class="secondary-button" type="button">
+                    ← Anterior cuarto
+                </button>
+
+                <span id="room-indicator">
+                    01 / 03
+                </span>
+
+                <button id="next-room" class="secondary-button" type="button">
+                    Siguiente cuarto →
+                </button>
+
+            </nav>
+
+            <!-- BOTÓN FINAL (SOLO APARECE AL COMPLETAR TODOS LOS OBJETOS) -->
+            <div class="room-letter-cta">
+                <button id="btn-ir-carta" class="secondary-button btn-carta hidden" type="button">
+                    ✉️ Abrir la carta
+                </button>
+            </div>
+
+            <!-- MENÚ INFERIOR -->
+            <section class="museum-tools" aria-label="Herramientas del estudio">
+
+                <button class="tool-button active" data-panel="exploration" type="button">
+                    <span>✧</span>
+                    Exploración
+                </button>
+
+                <button class="tool-button" data-panel="inventory" type="button">
+                    <span>◇</span>
+                    Inventario
+                </button>
+
+                <button class="tool-button" data-panel="catalog" type="button">
+                    <span>▤</span>
+                    Catálogo
+                </button>
+
+            </section>
+
+
+            <!-- PANELES INFERIORES -->
+            <section id="information-panel" class="information-panel">
+
+                <div id="exploration-panel" class="tool-panel">
+                    <p>
+                        «A veces, los objetos más pequeños guardan los significados más grandes; solo hace falta detenernos un momento para descubrir las historias que esconden».
+                    </p>
+                </div>
+
+                <div id="inventory-panel" class="tool-panel hidden">
+                    <h3>TU COLECCIÓN</h3>
+                    <div id="inventory-items" class="inventory-grid"></div>
+                </div>
+
+                <div id="catalog-panel" class="tool-panel hidden">
+                    <h3>EL CATÁLOGO DE ESTUDIO</h3>
+                    <div id="catalog-items" class="inventory-grid"></div>
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="museum-footer">
+            <span>EL ESTUDIO OLVIDADO</span>
+            <span>UN LUGAR PARA PERDERTE</span>
+        </footer>
+
+    </main>
+
+
+    <!-- VENTANA DE ARTEFACTOS -->
+    <div id="artifact-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="artifact-name">
+
+        <div class="modal-content">
+
+            <button id="close-modal" class="close-button" type="button" aria-label="Cerrar">
+                ×
+            </button>
+
+            <p class="eyebrow" id="artifact-category">
+                UN PEQUEÑO DESCUBRIMIENTO
+            </p>
+
+            <div id="artifact-image" class="artifact-image">
+                ✧
+            </div>
+
+            <h2 id="artifact-name">
+                OBJETO DESCONOCIDO
+            </h2>
+
+            <p id="artifact-description"></p>
+
+            <div class="artifact-details">
+                <span>RAREZA</span>
+                <strong id="artifact-rarity"></strong>
+            </div>
+
+            <button id="collect-button" class="primary-button" type="button">
+                Conservar este recuerdo
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- MENSAJES DEL JUEGO -->
+    <div id="notification" class="notification hidden" role="status" aria-live="polite"></div>
+
+    <!-- TRANSICIÓN ENTRE VISTAS -->
+    <div id="transicion-pagina" class="transicion-overlay" aria-hidden="true"></div>
+
+    <!-- SEGUNDA VISTA: CARTA ABIERTA + FOTOS LATERALES -->
+    <section id="vista-carta" class="vista-carta hidden" aria-label="Carta final">
+        <button id="btn-volver" class="btn-volver" type="button">← Volver</button>
+
+        <div class="composicion-carta">
+            <!-- CENTRO: SOBRE Y CARTA ABIERTA -->
+            <div class="columna-carta">
+                <div id="sobre" class="sobre" role="button" tabindex="0" aria-label="Abrir o cerrar carta">
+                    <div class="sobre-tapa"></div>
+                    <div class="sobre-frente"></div>
+                    <div class="sello-sobre" aria-hidden="true">✦</div>
+                    <article class="hoja-carta">
+                        <p class="carta-etiqueta">RECUERDO DESBLOQUEADO</p>
+                        <h2>Para ti</h2>
+                        <div class="carta-texto">
+                            <p>
+                                Reuniste cada uno de los objetos del estudio. Cada detalle que encontraste guarda un pedacito de historia, y esta carta existe para celebrar ese recorrido.
+                            </p>
+                            <p>
+                                Aquí puedes escribir un mensaje tan largo como quieras. Al desplazarte hacia abajo, la carta seguirá mostrando todo el texto mientras las fotografías permanecen acompañando la lectura a un lado.
+                            </p>
+                            <p>
+                                Gracias por tomarte el tiempo de observar las cosas pequeñas, por la paciencia y por hacer que cada recuerdo valga la pena conservarse.
+                            </p>
+                            <span class="firma">— Con cariño</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- LATERAL: FOTOGRAFÍAS SUPERPUESTAS (FIJAS AL HACER SCROLL EN PC) -->
+            <aside class="columna-fotos">
+                <div id="pila-fotos" class="pila-fotos" aria-label="Galería de recuerdos">
+                    <div class="foto-card">
+                        <img src="fondos/estudio.png" alt="Recuerdo 1">
+                        <span>Nuestro primer recuerdo</span>
+                    </div>
+                    <div class="foto-card">
+                        <img src="fondos/biblioteca.png" alt="Recuerdo 2">
+                        <span>Un momento especial</span>
+                    </div>
+                    <div class="foto-card">
+                        <img src="fondos/balcon.png" alt="Recuerdo 3">
+                        <span>Para recordar siempre</span>
+                    </div>
+                </div>
+                <button id="btn-siguiente-foto" class="btn-siguiente-foto" type="button">
+                    Siguiente foto →
+                </button>
+            </aside>
+        </div>
+    </section>
+
+    <!-- AVISO CENTRADO TEMPORAL -->
+    <div id="letter-unlock-toast" class="letter-unlock-toast hidden" role="status" aria-live="polite">
+        <p class="eyebrow">COLECCIÓN COMPLETA</p>
+        <strong>¡Has desbloqueado una carta!</strong>
+        <span>Reuniste todos los objetos del estudio.</span>
+    </div>
+
+    <script src="editions.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
