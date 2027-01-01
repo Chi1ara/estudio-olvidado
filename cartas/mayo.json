@@ -1,0 +1,15 @@
+{
+  "visitorName": "Mayo",
+  "letterLabel": "RECUERDO DESBLOQUEADO",
+  "letterTitle": "Para Mayo",
+  "letterParagraphs": [
+    "Hola, Mayo, feliz año. Fue una coincidencia que te haya aparecido mi live, y es una de las mejores coincidencias que pudieron haber pasado. Me gusta platicar contigo, tus ideas, el apoyo que me das y cada momento; me gusta que entiendas las mmdas que digo porque tú sí le sabes. Eres una gran amistad, que nadie te diga lo contrario."
+  ],
+  "letterSignature": "— Con cariño Chia",
+  "nextPhotoLabel": "Siguiente foto →",
+  "photos": [
+    { "src": "fotos/mayo/1.jpg", "caption": "(≧∇≦)ﾉ" },
+    { "src": "fotos/mayo/2.jpg", "caption": "(●'◡'●)" },
+    { "src": "fotos/mayo/3.jpg", "caption": "(╯▽╰ )" }
+  ]
+}
