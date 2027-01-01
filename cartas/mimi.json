@@ -1,0 +1,15 @@
+{
+  "visitorName": "Mimi",
+  "letterLabel": "RECUERDO DESBLOQUEADO",
+  "letterTitle": "Para Mimi",
+  "letterParagraphs": [
+    "Hola, Mimi, feliz Año Nuevo. Te aprecio mucho, eres una gran persona; me gusta platicar contigo, escuchar lo que cuentas y hablar de temas que nos gustan. Eres una persona muy linda, platicar contigo es lo mejor y espero que sigamos hablando este nuevo año. Eres una gran mamá en Sky, gracias por serlo."
+  ],
+  "letterSignature": "— Con cariño Chia",
+  "nextPhotoLabel": "Siguiente foto →",
+  "photos": [
+    { "src": "fotos/mimi/1.jpg", "caption": "(≧∇≦)ﾉ" },
+    { "src": "fotos/mimi/2.jpg", "caption": "(●'◡'●)" },
+    { "src": "fotos/mimi/3.jpg", "caption": "(╯▽╰ )" }
+  ]
+}
