@@ -108,7 +108,7 @@ const artifacts = [
         name: "llave ornamentada",
         category: "Decoración",
         description: "No todas las puertas se abren fácilmente, y no todas las llaves sirven para lo mismo. En la vida, cada experiencia nos acerca a nuevas oportunidades y descubrimientos.",
-        rarity: "Impossible",
+        rarity: "Imposible",
         image: "objetos/llave.png",
         room: "taller"
     },
