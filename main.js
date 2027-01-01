@@ -54,7 +54,7 @@ const artifacts = [
         name: "Recuerdos en estrellas",
         category: "Recuerdos efímero",
         description: "Un pequeño universo lleno de momentos que alguna vez parecieron cotidianos, pero que hoy significan mucho. Cada estrella guarda una sonrisa, una experiencia o un instante que merece ser recordado, porque incluso los momentos más pequeños pueden convertirse en grandes tesoros.",
-        rarity: "Rare",
+        rarity: "Raro",
         image: "objetos/frasco.png",
         room: "libreria"
     },
@@ -63,7 +63,7 @@ const artifacts = [
         name: "Flor de cristal",
         category: "Flor",
         description: "Cada flor tiene su momento para florecer, al igual que cada persona tiene su propio ritmo. Nos recuerdan que la belleza también está en los cambios, en los comienzos y en aprender a disfrutar el presente.",
-        rarity: "Unusual",
+        rarity: "Inusual",
         image: "objetos/flor.png",
         room: "libreria"
     },
@@ -72,7 +72,7 @@ const artifacts = [
         name: "Mariposa fragil",
         category: "Pequeño acompañante",
         description: "Un recordatorio de que crecer también significa transformarse. Cada etapa, por difícil que sea, nos permite dejar atrás lo que fuimos y descubrir en quién podemos convertirnos.",
-        rarity: "Uncommon",
+        rarity: "Poco común",
         image: "objetos/mariposa.png",
         room: "libreria"
     },
@@ -81,7 +81,7 @@ const artifacts = [
         name: "Carta sellada",
         category: "Recuerdo personal",
         description: "Hay sentimientos que encuentran su mejor forma de expresarse a través de las palabras. Una carta guarda pensamientos, emociones y mensajes que el tiempo no siempre consigue borrar.",
-        rarity: "Rare",
+        rarity: "Raro",
         image: "objetos/carta.png",
         room: "balcón"
     },
@@ -90,7 +90,7 @@ const artifacts = [
         name: "Pluma anticuada",
         category: "Herramienta de escritura",
         description: "Cada trazo guarda una historia, así como cada día añade una página a nuestra propia vida. Nos recuerda que, aunque no podamos cambiar lo escrito, siempre podemos continuar la historia.",
-        rarity: "Unusual",
+        rarity: "Inusual",
         image: "objetos/pluma.png",
         room: "taller"
     },
@@ -99,7 +99,7 @@ const artifacts = [
         name: "La vela silenciosa",
         category: "Un recuerdo de otro mundo",
         description: "Una luz pequeña capaz de acompañarnos en los momentos más inciertos. Nos enseña que incluso en los días difíciles podemos encontrar motivos para mantener viva nuestra esperanza.",
-        rarity: "Common",
+        rarity: "Común",
         image: "objetos/vela.png",
         room: "taller"
     },
@@ -108,7 +108,7 @@ const artifacts = [
         name: "llave ornamentada",
         category: "Decoración",
         description: "No todas las puertas se abren fácilmente, y no todas las llaves sirven para lo mismo. En la vida, cada experiencia nos acerca a nuevas oportunidades y descubrimientos.",
-        rarity: "Rare",
+        rarity: "Impossible",
         image: "objetos/llave.png",
         room: "taller"
     },
@@ -117,7 +117,7 @@ const artifacts = [
         name: "Piedra lunar",
         category: "Recuerdo celestial",
         description: "Un visitante inesperado que deja una huella a su paso. Como los acontecimientos de la vida, llega sin avisar y puede cambiar nuestra forma de ver el mundo.",
-        rarity: "Extraordinary",
+        rarity: "Extraordinario",
         image: "objetos/meteorito.png",
         room: "balcón"
     },
@@ -126,7 +126,7 @@ const artifacts = [
         name: "Estrella resplandeciente",
         category: "Guía del nuevo mañana",
         description: "Una pequeña luz que permanece incluso en la oscuridad. Nos recuerda que siempre podemos encontrar esperanza, perseguir nuestros sueños y descubrir algo que nos motive a seguir adelante.",
-        rarity: "Impossible",
+        rarity: "Raro",
         image: "objetos/estrella.png",
         room: "balcón"
     }
